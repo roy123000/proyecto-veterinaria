@@ -1,59 +1,96 @@
-# ProyectoVeterinaria
+# Sistema de Gestión para Clínica Veterinaria 🐶🐱
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.18.
+## Descripción
 
-## Development server
+Este proyecto consiste en el desarrollo de una aplicación web para la gestión de una clínica veterinaria, implementada con Angular y TypeScript.
 
-To start a local development server, run:
+El sistema permite registrar mascotas, administrar citas veterinarias y consultar el historial de atención, facilitando la organización de la información y mejorando el proceso de atención al cliente.
+
+---
+
+## Objetivos
+
+- Registrar mascotas y sus propietarios.
+- Gestionar citas veterinarias.
+- Consultar el historial de mascotas.
+- Aplicar buenas prácticas de desarrollo con Angular.
+
+---
+
+## Tecnologías utilizadas
+
+- Angular 21
+- TypeScript
+- HTML5
+- CSS3
+- Bootstrap 5
+- Bootstrap Icons
+- Reactive Forms
+
+---
+
+## Funcionalidades
+
+- Registro de mascotas.
+- Agenda de citas veterinarias.
+- Historial de atención.
+- Validación de formularios.
+- Pipe personalizado para mostrar el estado de las citas.
+- Directiva personalizada para resaltar citas pendientes.
+- Navegación mediante Angular Router.
+
+---
+
+## Estructura del proyecto
+
+```text
+src/
+ ├── app/
+ │   ├── dashboard/
+ │   ├── mascotas/
+ │   ├── citas/
+ │   ├── historial/
+ │   └── shared/
+```
+
+---
+
+## Instalación
+
+1. Clonar el repositorio:
+
+```bash
+git clone https://github.com/TU-USUARIO/proyecto-veterinaria.git
+```
+
+2. Ingresar al proyecto:
+
+```bash
+cd proyecto-veterinaria
+```
+
+3. Instalar dependencias:
+
+```bash
+npm install
+```
+
+4. Ejecutar el proyecto:
 
 ```bash
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+5. Abrir en el navegador:
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
+```
+http://localhost:4200
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+---
 
-```bash
-ng generate --help
-```
+## Autor
 
-## Building
+**Emerson**
 
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Proyecto desarrollado para el curso **Proyecto de Integración de los Componentes de las Capas de Datos, Negocio y Vista**.
